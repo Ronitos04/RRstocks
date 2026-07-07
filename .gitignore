@@ -36,6 +36,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# claude code local settings (may contain secrets from permission history)
+.claude/settings.local.json
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
